@@ -1,0 +1,2 @@
+# encalado
+Dashboard para encalado
